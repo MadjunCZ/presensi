@@ -8,6 +8,7 @@ use Illuminate\Http\Request;
 use Illuminate\View\View;
 use Illuminate\Http\RedirectResponse;
 use Carbon\Carbon;
+use Illuminate\Support\Facades\Storage;
 
 class AbsensiController extends Controller
 {
@@ -113,19 +114,17 @@ class AbsensiController extends Controller
             } else {
                 $ext = 'jpg';
             }
-            $fotoData = base64_decode($fotoData);
+
+            $fotoData = base64_decode($fotoData, true);
+
             if ($fotoData !== false) {
                 $filename = 'absensi-' . $validated['nip'] . '-' . now()->format('YmdHis') . '.' . $ext;
-                $dir = public_path('foto-absensi/' . $kegiatan->id);
-                
-                // Buat direktori jika belum ada
-                if (!file_exists($dir)) {
-                    mkdir($dir, 0755, true);
-                }
-                
-                file_put_contents($dir . '/' . $filename, $fotoData);
+
                 $fotoPath = 'foto-absensi/' . $kegiatan->id . '/' . $filename;
+
+                Storage::disk('public')->put($fotoPath, $fotoData);
             }
+
         }
 
         // Prepare attendance data
