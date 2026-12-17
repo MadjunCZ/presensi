@@ -9,13 +9,13 @@
     <!-- Open Graph Meta Tags for Social Media Preview -->
     <meta property="og:title" content="{{ $kegiatan->nama_kegiatan ?? 'Form Absensi' }}">
     <meta property="og:description" content="Form Absensi - {{ $kegiatan->nama_kegiatan ?? 'Kegiatan' }}">
-    <meta property="og:image" content="https://portal.kemenagnganjuk.id/logo-kemenag.webp">
+    <meta property="og:image" content="https://ptsp.kemenagnganjuk.id/images/logo-kemenag.webp">
     <meta property="og:type" content="website">
     <meta property="og:url" content="{{ request()->url() }}">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="{{ $kegiatan->nama_kegiatan ?? 'Form Absensi' }}">
     <meta name="twitter:description" content="Form Absensi - {{ $kegiatan->nama_kegiatan ?? 'Kegiatan' }}">
-    <meta name="twitter:image" content="https://portal.kemenagnganjuk.id/logo-kemenag.webp">
+    <meta name="twitter:image" content="https://ptsp.kemenagnganjuk.id/images/logo-kemenag.webp">
     
     <!-- Bootstrap 5 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -391,7 +391,7 @@
     <div class="header-section">
         <div class="container">
             <div class="d-flex align-items-center">
-                <img src="https://portal.kemenagnganjuk.id/logo-kemenag.webp" alt="Logo Kemenag" height="50" class="me-3" style="object-fit: contain;">
+                <img src="https://ptsp.kemenagnganjuk.id/images/logo-kemenag.webp" alt="Logo Kemenag" height="50" class="me-3" style="object-fit: contain;">
                 <div>
                     <h4 class="mb-0">Form Absensi</h4>
                 </div>
@@ -405,7 +405,7 @@
             <div class="card-body p-4">
                 <div class="d-flex align-items-center justify-content-center text-center">
                     <div>
-                        <img src="https://portal.kemenagnganjuk.id/logo-kemenag.webp" alt="Logo Kemenag" height="80" class="mb-3" style="object-fit: contain; ">
+                        <img src="https://ptsp.kemenagnganjuk.id/images/logo-kemenag.webp" alt="Logo Kemenag" height="80" class="mb-3" style="object-fit: contain; ">
                         <h3 class="mb-2" style="font-weight: 700;">{{ $kegiatan->nama_kegiatan }}</h3>
                     </div>
                 </div>

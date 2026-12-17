@@ -226,7 +226,7 @@
 
     <div class="card">
         <div class="card-body text-center">
-            <img src="https://portal.kemenagnganjuk.id/logo-kemenag.webp" alt="Logo Kemenag" height="60" class="mb-3" style="object-fit: contain;">
+            <img src="https://ptsp.kemenagnganjuk.id/images/logo-kemenag.webp" alt="Logo Kemenag" height="60" class="mb-3" style="object-fit: contain;">
             <div class="success-icon">
                 <i class="bi bi-check-lg"></i>
             </div>

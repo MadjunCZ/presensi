@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', 'Absensi Digital')</title>
-    <link rel="icon" href="https://portal.kemenagnganjuk.id/logo-kemenag.webp" type="image/webp">
+    <link rel="icon" href="https://ptsp.kemenagnganjuk.id/images/logo-kemenag.webp" type="image/webp">
     
     <!-- Bootstrap 5 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -227,7 +227,7 @@
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary no-print sticky-top">
         <div class="container-fluid">
             <a class="navbar-brand" href="{{ route('admin.kegiatan.index') }}">
-                <img src="https://portal.kemenagnganjuk.id/logo-kemenag.webp" alt="Logo Kemenag" height="40" class="me-2">
+                <img src="https://ptsp.kemenagnganjuk.id/images/logo-kemenag.webp" alt="Logo Kemenag" height="40" class="me-2">
                 <span>Absensi Digital</span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
